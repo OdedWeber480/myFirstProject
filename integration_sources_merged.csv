@@ -1,0 +1,32 @@
+Integration,File 15:00 (sources),File 15:04 (sources),Combined (sum)
+Generic Collector,4,27,31
+Zscaler Internet Access,8,8,16
+Google Workspace Admin Reports,3,12,15
+Abnormal Security,4,8,12
+Corelight,0,12,12
+AWS VPC Flow Logs,1,9,10
+Qualys VMDR,4,6,10
+Atlassian Org Audit Logs,1,8,9
+Mimecast,1,7,8
+Salesforce Event Monitoring,1,6,7
+Sophos Central,2,4,6
+AWS EKS,0,4,4
+AWS ELB,0,4,4
+Akamai SIEM Integration,1,3,4
+Atlassian Guard Detect,0,4,4
+Google Workspace Cloud Identity Admin Reports,1,3,4
+JumpCloud Directory Insights,1,3,4
+Snowflake Data Cloud,2,2,4
+Authentik Events,0,3,3
+Claude Compliance,1,2,3
+GCP Audit Logs (Data Access),1,2,3
+AWS Route53 Resolver,0,2,2
+Box Enterprise Events,0,2,2
+Cyera Event & Audit Collector,0,2,2
+F5 Distributed Cloud,2,0,2
+OneLogin Events,1,1,2
+Oracle OCI,0,2,2
+AWS CloudFront Access Logs,0,1,1
+AWS Network Firewall,0,1,1
+Google Apigee,1,0,1
+Google Cloud NGFW Rules,0,1,1
